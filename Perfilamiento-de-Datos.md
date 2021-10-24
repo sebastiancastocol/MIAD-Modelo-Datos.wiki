@@ -56,10 +56,10 @@ Antes de analizar los archivos en cuestión, a continuación se aprecia la distr
 
 Para efectos prácticos, las columnas tipo entero o float se considerarán numéricas y las tipo Object, categóricas. De acuerdo a esto, en la Tabla 3 se sintetizan algunas características relevantes de cada archivo.
 
-|Archivo|Columnas Numéricas|Columnas Categóricas|Total Columnas|Total Filas|
-|-------------|-------:|-------:|-------:|-------:|
-|Vuelos       |       7|       6|      13|   67599|
-|Aeropuertos  |      10|      13|      23|     292|
+|Archivo|Columnas Numéricas|Columnas Categóricas|Total Columnas|Total Filas|Periodo|
+|-------------|-------:|-------:|-------:|-------:|-----------------|
+|Vuelos       |       7|       6|      13|   67599|[2010-01,2013-12]|
+|Aeropuertos  |      10|      13|      23|     292|               NA|
 
 **Tabla 3: Características generales de archivos**
 
@@ -84,7 +84,9 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 
 **Tabla 4: Medidas descriptivas de datos numéricos en Vuelos**
 
-### Histogramas
+### Gráficos
+
+En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las variables numéricas del archivo *vuelos*. 
 
 <table>
 <tr><th> Imagen 1: Barplot, vuelos por año </th><th> Imagen 2: Barplot, vuelos por mes </th></tr>
@@ -99,7 +101,7 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 </td></tr> </
 
 <table>
-<tr><th> Imagen 3: Histograma, Frecuencia de vuelos </th><th> Imagen 4: Histograma, Frecuencia de sillas </th><th> Imagen 5: Histograma, Frecuencia de carga ofrecida </th></tr>
+<tr><th> Imagen 3: Histograma, frecuencia de vuelos </th><th> Imagen 4: Histograma, frecuencia de sillas </th><th> Imagen 5: Histograma, frecuencia de carga ofrecida </th></tr>
 <tr><td>
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_vuelos.png)
@@ -115,7 +117,7 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 </td></tr> </
 
 <table>
-<tr><th> Imagen 1: Barplot, vuelos por año </th><th> Imagen 2: Barplot, vuelos por mes </th></tr>
+<tr><th> Imagen 6: Histogramas, frecuencia de número de pasajeros </th><th> Imagen 7: Histograma, frecuencia de carga abordo </th></tr>
 <tr><td>
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_pasajeros.png)
@@ -127,6 +129,8 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 </td></tr> </
 
 ## Aeropuertos
+
+### Medidas descriptivas
 
 |medida| Unnamed: 0|   latitud|  longitud| longitud_pista| ancho_pista|      pbmo| elevacion| numero_vuelos_origen| gcd_departamento| gcd_municipio|
 |------|----------:|---------:|---------:|--------------:|-----------:|---------:|---------:|--------------------:|----------------:|-------------:|
@@ -140,3 +144,26 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 |max   |     862.00|   13.3572|  -67.0776|        3800.00|       75.00|  63196.00|   9740.00|           1804153.00|            99.00|      99773.00|
 
 **Tabla 5: Medidas descriptivas de datos numéricos de Aeropuertos** 
+
+### Gráficos
+
+
+<table>
+<tr><th> Imagen 8: Histograma, frecuencia de latitudes de Aeropuertos </th><th> Imagen 9: Histograma, frecuencia de longitudes de aeropuertos </th><th> Imagen 10: Histograma, frecuencia de longitud de pista </th><th> Imagen 11: Histograma, frecuencia de ancho de pista </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_pasajeros.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
+
+</td></tr> </
