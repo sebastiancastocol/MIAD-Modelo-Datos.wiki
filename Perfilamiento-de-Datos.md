@@ -152,18 +152,18 @@ En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las 
 <tr><th> Imagen 8: Histograma, frecuencia de latitudes de Aeropuertos </th><th> Imagen 9: Histograma, frecuencia de longitudes de aeropuertos </th><th> Imagen 10: Histograma, frecuencia de longitud de pista </th><th> Imagen 11: Histograma, frecuencia de ancho de pista </th></tr>
 <tr><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_pasajeros.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_latitud.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_longitud.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_longitud_pista.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_ncho_pista.png)
 
 </td></tr> </
