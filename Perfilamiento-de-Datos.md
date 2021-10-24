@@ -114,6 +114,18 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 
 </td></tr> </
 
+<table>
+<tr><th> Imagen 1: Barplot, vuelos por año </th><th> Imagen 2: Barplot, vuelos por mes </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_pasajeros.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
+
+</td></tr> </
+
 ## Aeropuertos
 
 |medida| Unnamed: 0|   latitud|  longitud| longitud_pista| ancho_pista|      pbmo| elevacion| numero_vuelos_origen| gcd_departamento| gcd_municipio|
