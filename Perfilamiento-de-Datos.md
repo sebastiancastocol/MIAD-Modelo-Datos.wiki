@@ -67,6 +67,8 @@ Para efectos prácticos, las columnas tipo entero o float se considerarán numé
 
 ## Vuelos
 
+En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos contenidos en el archivo de vuelos. Es importante mencionar que algunas columnas no ameritan necesariamente un análisis descriptivo al formar parte de una serie de tiempo, en este caso, las variables *ano* y *mes*. Para el resto de columnas, la mediana difiere considerablemente de la media, lo cuál indica que los datos tiene sesgo, además, las desviación estándar es superior a la media, dejando ver que la dispersión de dichos datos es alta. Cabe resaltar que este archivo, y específico esta tabla, es transaccional, por lo que tiene más sentido realizar un perfilamiento de los datos.
+
 |medida|      ano|         mes|    vuelos|    sillas| carga_ofrecida| pasajeros| carga_bordo|
 |------|--------:|-----------:|---------:|---------:|--------------:|---------:|-----------:|
 |count | 58971.00|    58971.00|  58971.00|  58971.00|       58971.00|  58971.00|    58971.00|
@@ -80,3 +82,15 @@ Para efectos prácticos, las columnas tipo entero o float se considerarán numé
 
 **Tabla 4: Medidas descriptivas de datos numéricos en Vuelos**
 
+## Aeropuertos
+
+|medida| Unnamed: 0|   latitud|  longitud| longitud_pista| ancho_pista|      pbmo| elevacion| numero_vuelos_origen| gcd_departamento| gcd_municipio|
+|------|----------:|---------:|---------:|--------------:|-----------:|---------:|---------:|--------------------:|----------------:|-------------:|
+|count |     292.00|  292.0000|  292.0000|         292.00|      292.00|    237.00|    292.00|               221.00|           292.00|        292.00|
+|mean  |     274.26|    5.5433|  -73.2461|         962.45|       17.63|   5683.34|   1073.31|            185576.40|            63.03|      63341.64|
+|std   |     248.70|    2.3827|    2.2961|         540.02|       10.36|   9669.19|   1580.86|            312190.20|            27.46|      27463.26|
+|min   |       2.00|   -0.7831|  -81.7113|         200.00|       10.00|    400.00|      0.00|                 1.00|             5.00|       5031.00|
+|25%   |     108.25|    4.2232|  -74.9224|         700.00|       10.00|   2000.00|    357.00|                51.00|            50.00|      50001.00|
+|50%   |     177.00|    5.3072|  -73.0451|         800.00|       15.00|   2000.00|    597.00|              5850.00|            73.00|      73275.00|
+|75%   |     353.00|    6.8223|  -71.6094|        1200.00|       20.00|   4500.00|    870.00|            240331.00|            85.00|      85250.00|
+|max   |     862.00|   13.3572|  -67.0776|        3800.00|       75.00|  63196.00|   9740.00|           1804153.00|            99.00|      99773.00|
