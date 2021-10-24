@@ -266,29 +266,29 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 
 
 <table>
-<tr><th> Imagen 15: Barplot, vuelos por destino </th><th> Imagen 16: Barplot, vuelos por empresa </th><th> Imagen 17: Barplot, vuelos por origen </th></tr>
+<tr><th> Imagen 23: Barplot, aeropuertos por explotador </th><th> Imagen 24: Barplot, aeropuertos por municipio </th><th> Imagen 24: Barplot, aeropuertos por propietario </th></tr>
 <tr><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_destino.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_explotador.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_empresa.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_municipio.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_origen.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_propietario.png)
 
 </td></tr> </table>
 
 <table>
-<tr><th> Imagen 18: Barplot, vuelos por tipo de equipo </th><th> Imagen 19: Barplot, vuelos por tipo de vuelo </th></tr>
+<tr><th> Imagen 25: Barplot, aeropuertos por resolución </th><th> Imagen 26: Barplot, aeropuertos por tipo </th></tr>
 <tr><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_tipo_equipo.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_tipo_resolucion.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_tipo_vuelo.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_tipo_tipo.png)
 
 </td></tr> </table>
