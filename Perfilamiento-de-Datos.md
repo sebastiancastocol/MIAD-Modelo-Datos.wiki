@@ -200,6 +200,7 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 
 ## Vuelos 
 
+En la Tabla 6 se aprecian cifras relevantes de las variables categóricas de la tabla de *vuelos*. Note que la variables tienen valores únicos superiores a 10, a excepción de la variable *tráfico*. Es por eso que dichas variables se han graficado en barplots únicamente con el top 10 (imagen 15 a 19).
 
 | a      | origen | destino | tipo_equipo | tipo_vuelo | trafico |     empresa |
 |--------|-------:|--------:|------------:|-----------:|--------:|------------:|
@@ -207,6 +208,8 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 | unique |    111 |     110 |          94 |          4 |       1 |          71 |
 | top    |    BOG |     BOG |        B190 |          T |       N | SEARCA S.A. |
 | freq   |  18257 |   18161 |        6262 |      41371 |   66705 |        8522 |
+
+**Tabla 6: sumario de variables categóricas de vuelos**
 
 <table>
 <tr><th> Imagen 15: Barplot, vuelos por destino </th><th> Imagen 16: Barplot, vuelos por empresa </th><th> Imagen 17: Barplot, vuelos por origen </th></tr>
@@ -238,6 +241,8 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 
 ## Aeropuertos
 
+En la Tabla 7 se aprecian cifras relevantes de las variables categóricas de la tabla de *aeropuertos*. Note que la variables tienen valores únicos superiores a 10, a excepción de la variable *categoria*. Es por eso que dichas variables se han graficado en barplots únicamente con el top 10 (imagen 15 a 19).
+
 |        | sigla | iata |     nombre |      municipio | departamento | categoria | propietario | explotador | resolucion | fecha_construccion | fecha_vigencia | clase |       tipo |
 |--------|------:|-----:|-----------:|---------------:|-------------:|----------:|------------:|-----------:|-----------:|-------------------:|---------------:|------:|-----------:|
 | count  |   292 |   83 |        292 |            292 |          292 |       292 |         289 |        292 |        286 |                292 |             71 |   292 |        292 |
@@ -245,7 +250,7 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 | top    |   CUC |  CUC | LAS FLORES | Paz de Ariporo |     Casanare | Aeródromo |   AEROCIVIL |  AEROCIVIL |   4541,000 |         1987-02-02 |     2016-11-07 |    1A | Fumigación |
 | freq   |     3 |    3 |          3 |             21 |           82 |       231 |          76 |         60 |         14 |                 14 |              8 |   173 |         94 |
 
-
+**Tabla 7: sumario de variables categóricas de aeropuertos**
 
 
 <table>
