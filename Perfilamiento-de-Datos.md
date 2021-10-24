@@ -241,7 +241,7 @@ En la Tabla 6 se aprecian cifras relevantes de las variables categóricas de la 
 
 ## Aeropuertos
 
-En la Tabla 7 se aprecian cifras relevantes de las variables categóricas de la tabla de *aeropuertos*. Note que la variables tienen valores únicos superiores a 10, a excepción de la variable *categoria*. Es por eso que dichas variables se han graficado en barplots únicamente con el top 10 (imagen 15 a 19).
+En la Tabla 7 se aprecian cifras relevantes de las variables categóricas de la tabla de *aeropuertos*. Note que la variables tienen valores únicos superiores a 10, a excepción de la variable *categoria*. Es por eso que dichas variables se han graficado en barplots únicamente con el top 10 (imagen 19 a 27).
 
 |        | sigla | iata |     nombre |      municipio | departamento | categoria | propietario | explotador | resolucion | fecha_construccion | fecha_vigencia | clase |       tipo |
 |--------|------:|-----:|-----------:|---------------:|-------------:|----------:|------------:|-----------:|-----------:|-------------------:|---------------:|------:|-----------:|
@@ -271,7 +271,7 @@ En la Tabla 7 se aprecian cifras relevantes de las variables categóricas de la 
 
 
 <table>
-<tr><th> Imagen 23: Barplot, aeropuertos por explotador </th><th> Imagen 24: Barplot, aeropuertos por municipio </th><th> Imagen 24: Barplot, aeropuertos por propietario </th></tr>
+<tr><th> Imagen 23: Barplot, aeropuertos por explotador </th><th> Imagen 24: Barplot, aeropuertos por municipio </th><th> Imagen 25: Barplot, aeropuertos por propietario </th></tr>
 <tr><td>
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_explotador.png)
@@ -287,7 +287,7 @@ En la Tabla 7 se aprecian cifras relevantes de las variables categóricas de la 
 </td></tr> </table>
 
 <table>
-<tr><th> Imagen 25: Barplot, aeropuertos por resolución </th><th> Imagen 26: Barplot, aeropuertos por tipo </th></tr>
+<tr><th> Imagen 26: Barplot, aeropuertos por resolución </th><th> Imagen 27: Barplot, aeropuertos por tipo </th></tr>
 <tr><td>
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_resolucion.png)
