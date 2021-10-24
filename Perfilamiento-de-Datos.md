@@ -208,4 +208,87 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 | top    |    BOG |     BOG |        B190 |          T |       N | SEARCA S.A. |
 | freq   |  18257 |   18161 |        6262 |      41371 |   66705 |        8522 |
 
-## Vuelos 
+<table>
+<tr><th> Imagen 15: Barplot, vuelos por destino </th><th> Imagen 16: Barplot, vuelos por empresa </th><th> Imagen 17: Barplot, vuelos por origen </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_destino.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_empresa.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_origen.png)
+
+</td></tr> </table>
+
+<table>
+<tr><th> Imagen 18: Barplot, vuelos por tipo de equipo </th><th> Imagen 19: Barplot, vuelos por tipo de vuelo </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_tipo_equipo.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_tipo_vuelo.png)
+
+</td></tr> </table>
+
+## Aeropuertos
+
+|        | sigla | iata |     nombre |      municipio | departamento | categoria | propietario | explotador | resolucion | fecha_construccion | fecha_vigencia | clase |       tipo |
+|--------|------:|-----:|-----------:|---------------:|-------------:|----------:|------------:|-----------:|-----------:|-------------------:|---------------:|------:|-----------:|
+| count  |   292 |   83 |        292 |            292 |          292 |       292 |         289 |        292 |        286 |                292 |             71 |   292 |        292 |
+| unique |   212 |   61 |        206 |            122 |           30 |         4 |         120 |        103 |        165 |                194 |             55 |    15 |          4 |
+| top    |   CUC |  CUC | LAS FLORES | Paz de Ariporo |     Casanare | Aeródromo |   AEROCIVIL |  AEROCIVIL |   4541,000 |         1987-02-02 |     2016-11-07 |    1A | Fumigación |
+| freq   |     3 |    3 |          3 |             21 |           82 |       231 |          76 |         60 |         14 |                 14 |              8 |   173 |         94 |
+
+
+
+
+<table>
+<tr><th> Imagen 20: Barplot, aeropuertos por categoria </th><th> Imagen 21: aeropuertos por clase </th><th> Imagen 22: aeropuertos por departamento </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_categoria.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_clase.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_departamento.png)
+
+</td></tr> </table>
+
+
+<table>
+<tr><th> Imagen 15: Barplot, vuelos por destino </th><th> Imagen 16: Barplot, vuelos por empresa </th><th> Imagen 17: Barplot, vuelos por origen </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_destino.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_empresa.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_origen.png)
+
+</td></tr> </table>
+
+<table>
+<tr><th> Imagen 18: Barplot, vuelos por tipo de equipo </th><th> Imagen 19: Barplot, vuelos por tipo de vuelo </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_tipo_equipo.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/vue_bar_tipo_vuelo.png)
+
+</td></tr> </table>
