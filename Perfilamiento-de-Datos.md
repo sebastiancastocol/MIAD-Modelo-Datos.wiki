@@ -285,10 +285,10 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 <tr><th> Imagen 25: Barplot, aeropuertos por resolución </th><th> Imagen 26: Barplot, aeropuertos por tipo </th></tr>
 <tr><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_tipo_resolucion.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_resolucion.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_tipo_tipo.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/aer_bar_tipo.png)
 
 </td></tr> </table>
