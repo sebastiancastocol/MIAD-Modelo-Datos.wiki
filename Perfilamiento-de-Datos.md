@@ -87,14 +87,30 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 ### Histogramas
 
 <table>
-<tr><th> Tabla 1: Tipos de datos de Vuelos </th><th> Tabla 2: Tipos de datos de Aeropuertos </th></tr>
+<tr><th> Imagen 1: Barplot, vuelos por año </th><th> Imagen 2: Barplot, vuelos por mes </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/bar_ano.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/bar_mes.png)
+
+</td></tr> </
+
+<table>
+<tr><th> Imagen 3: Histograma, Frecuencia de vuelos </th><th> Imagen 4: Histograma, Frecuencia de sillas </th><th> Imagen 5: Histograma, Frecuencia de carga ofrecida </th></tr>
 <tr><td>
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_vuelos.png)
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_vuelos.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_sillas.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_ofrecida.png)
 
 </td></tr> </
 
