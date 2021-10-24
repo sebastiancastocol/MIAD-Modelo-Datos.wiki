@@ -90,7 +90,7 @@ En la Tabla 4 se aprecian algunas medidas descriptivas de los datos numéricos c
 <tr><th> Tabla 1: Tipos de datos de Vuelos </th><th> Tabla 2: Tipos de datos de Aeropuertos </th></tr>
 <tr><td>
 
-
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_vuelos.pdf)
 
 </td><td>
 
