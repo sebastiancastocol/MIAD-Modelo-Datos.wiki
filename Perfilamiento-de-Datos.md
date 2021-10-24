@@ -207,3 +207,5 @@ En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas 
 | unique |    111 |     110 |          94 |          4 |       1 |          71 |
 | top    |    BOG |     BOG |        B190 |          T |       N | SEARCA S.A. |
 | freq   |  18257 |   18161 |        6262 |      41371 |   66705 |        8522 |
+
+## Vuelos 
