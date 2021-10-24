@@ -98,7 +98,7 @@ En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las 
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/bar_mes.png)
 
-</td></tr> </
+</td></tr> </table>
 
 <table>
 <tr><th> Imagen 3: Histograma, frecuencia de vuelos </th><th> Imagen 4: Histograma, frecuencia de sillas </th><th> Imagen 5: Histograma, frecuencia de carga ofrecida </th></tr>
@@ -114,7 +114,7 @@ En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las 
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_ofrecida.png)
 
-</td></tr> </
+</td></tr> </table>
 
 <table>
 <tr><th> Imagen 6: Histogramas, frecuencia de número de pasajeros </th><th> Imagen 7: Histograma, frecuencia de carga abordo </th></tr>
@@ -126,7 +126,9 @@ En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las 
 
 ![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_carga_bordo.png)
 
-</td></tr> </
+</td></tr> </table>
+
+
 
 ## Aeropuertos
 
@@ -147,6 +149,15 @@ En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las 
 
 ### Gráficos
 
+En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas de del archivo de *Aeropuertos*.
+
+* latitud: Aparentemente sigue el comportamiento de una función *normal*.
+* longitud: Aparentemente sigue el comportamiento de una función *beta* o *weibull*.
+* longitud de pista: Parece tener un comportamiento errático, no sigue el de una función específica.
+* ancho de pista: Parece tener un comportamiento errático, no sigue el de una función específica.
+* peso bruto máximo operacional: Aparentemente sigue el comportamiento de una función *gamma* o *lognormal*.
+* elevación: Aparentemente sigue el comportamiento de una función *gamma*.
+* vuelos: Aparentemente sigue el comportamiento de una función *exponencial*.
 
 <table>
 <tr><th> Imagen 8: Histograma, frecuencia de latitudes de Aeropuertos </th><th> Imagen 9: Histograma, frecuencia de longitudes de aeropuertos </th><th> Imagen 10: Histograma, frecuencia de longitud de pista </th><th> Imagen 11: Histograma, frecuencia de ancho de pista </th></tr>
@@ -164,6 +175,23 @@ En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las 
 
 </td><td>
 
-![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_ncho_pista.png)
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_ancho_pista.png)
 
-</td></tr> </
+</td></tr> </table>
+
+
+<table>
+<tr><th> Imagen 12: Histograma, frecuencia de peso bruto máximo operacional </th><th> Imagen 13: Histograma, frecuencia de elevaciones de aeropuertos </th><th> Imagen 14: Histograma, frecuencia de número de vuelos </th></tr>
+<tr><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_pbmo.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_elevacion.png)
+
+</td><td>
+
+![](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/hist_numero_vuelos_origen.png)
+
+</td></tr> </table>
