@@ -1,6 +1,6 @@
 # Vuelos
 
-En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las variables numéricas del archivo *vuelos*. 
+En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las variables numéricas del archivo *vuelos*. Los histogramas no evidencian que existan aoutliers, a pesar de que al usar el método de las 3 desviaciones estándar se logra encontrar, por ejemplo en el caso de las sillas, 12145 outliers. Por otro lado, existe en todos los histogramas una acumulación de los datos en el primer intervalo, lo cual abre la posibilidad, y solo la posibilidad, a que existan valores errados. Existen 12863 datos en los que los vuelos no dispones de sillas (valor = 0.0) pero si tienen pasajeros (valor > 0.0). La variable *trafico* tiene 894 registros incompletos (nan). La variable *empresa* tiene 427 registros en los que el valor es *no figura*, dejando sin algún criterio para asignar un valor a dichas filas. Existen 2705 registros con carga ofrecida igual a o y carga a bordo positiva, indicando un claro error de los datos. Un total de 4016 registros de la variable *sillas* no tiene información, 3482 registros de la variable *pasajeros* no dispone de información.
 
 <table>
 <tr><th> Imagen 1: Barplot, vuelos por año </th><th> Imagen 2: Barplot, vuelos por mes </th></tr>
@@ -43,6 +43,8 @@ En las Imágenes 1 a 7 se aprecian los histogramas y diagramas de barras de las 
 </td></tr> </table>
 
 # Aeropuertos
+
+En las imágenes 8 a 14 se muestran los histogramas de las variables numéricas de del archivo de *Aeropuertos*. Las distribuciones de los datos no permiten identificar la existencia clara de outliers. Se halló que a pesar de ser aparentemente una tabla paramétrica, existen aeropuertos con más de un registro, esto a razón de la fecha de construcción, dejando sin criterio claro la eliminación de parte de los registros aparentemente dobles.
 
 <table>
 <tr><th> Imagen 8: Histograma, frecuencia de latitudes de Aeropuertos </th><th> Imagen 9: Histograma, frecuencia de longitudes de aeropuertos </th><th> Imagen 10: Histograma, frecuencia de longitud de pista </th><th> Imagen 11: Histograma, frecuencia de ancho de pista </th></tr>
