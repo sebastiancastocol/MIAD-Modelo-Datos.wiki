@@ -10,4 +10,13 @@ Fue necesario recurrir a la limpieza de parte de los datos para poder realizar l
 
 # Archivo de Power BI
 
+En el siguiente link se puede descargar el archivo *.pbix* para *Power BI*. 
+
+* [Archivo Power BI](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/primerTablero1.pbix)
+
+# Video
+
+En el siguiente link se puede ver el video para el equipo que contrató el análisis.
+
+* [Video](https://youtu.be/YIjH4MQojwA)
 
