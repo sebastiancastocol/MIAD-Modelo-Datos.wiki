@@ -168,7 +168,7 @@ CREATE TABLE resolucion
 
 ```
 
-* Evidencia del proceso realizado
+# Evidencia del proceso realizado
 
 En la Imagen 1 se puede apreciar la ejecución satisfactoria del script en el numeral anterior en *SQL Management Studio*.
 
