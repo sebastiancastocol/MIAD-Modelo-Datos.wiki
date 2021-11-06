@@ -33,14 +33,3 @@ Se hizo la evaluación de las variables que tanto en el mundo real como en los d
 ![Modelo Relacional](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/DatabaseDiagram.svg)
 Imagen 1: Diagrama relacional (Modelo dimensional).
 
-
-
-* Evidencia del proceso realizado
-
-En la Imagen 2 y 3 se puede apreciar la ejecución satisfactoria de ambos script en *SQL Management Studio*.
-
-![okCreación](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/okCreacion.PNG) 
-Imagen 2
-
-![okInserción](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/okInsert.PNG)
-Imagen 3
