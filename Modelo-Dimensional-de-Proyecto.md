@@ -32,7 +32,10 @@ Se hizo la evaluación de las variables que tanto en el mundo real como en los d
 
 ![Modelo Relacional](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/DatabaseDiagram.svg)
 Imagen 1: Diagrama relacional (Modelo dimensional).
+
 # Script de Creación
+
+A continuación se aprecia el código que se debe usar para generar en *SQL* el modelo relacional mostrado en el numeral anterior. Al inicio del script se declara la eliminación de las tablas en caso de que existan, de manera que este funcione incluso una vez ya estén creadas las tablas siempre. La creación de cada tabla incluye las particularidades de los datos referentes a si puede o no recibir parámetros nulos y a si la columna debe contener valores no repetidos (relaciones uno a uno).
 
 ```
 DROP TABLE IF EXISTS resolucion;
@@ -199,7 +202,10 @@ CREATE TABLE resolucion
 );
 
 ```
+
 # Script de Inserción
+
+A continuación un script ejemplo que crea un registro por cada tabla conforme a las características de las tablas creadas bajo el script del numeral anterior.
 
 ```
 INSERT INTO departamento(gcd_departamento,departamento) VALUES('85','Casanare');
@@ -220,6 +226,10 @@ INSERT INTO resolucion(resolucion,fecha_vigencia,aeropuerto) VALUES('2000','01-0
 
 * Evidencia del proceso realizado
 
+En la Imagen 2 y 3 se puede apreciar la ejecución satisfactoria de ambos script en *SQL Management Studio*.
+
 ![okCreación](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/okCreacion.PNG) 
+Imagen 2
 
 ![okInserción](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/okInsert.PNG)
+Imagen 3
