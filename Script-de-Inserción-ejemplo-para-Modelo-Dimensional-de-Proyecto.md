@@ -18,3 +18,10 @@ INSERT INTO tipo_vuelo(tipo) VALUES('T');
 INSERT INTO vuelo(mes,ano,origen,destino,avion,tipo_vuelo,trafico,sillas,carga_ofrecida,pasajeros,carga_bordo,fecha) VALUES(1,2012,1,1,1,1,'N',0,0,4,100,'01-02-2012');
 INSERT INTO resolucion(resolucion,fecha_vigencia,aeropuerto) VALUES('2000','01-02-1987',1);
 ```
+
+# Evidencia del proceso realizado
+
+En la Imagen 1 se puede apreciar la ejecución satisfactoria del script en el numeral anterior en *SQL Management Studio*.
+
+![okInsercion](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/okCreacion.PNG) 
+Imagen 1
