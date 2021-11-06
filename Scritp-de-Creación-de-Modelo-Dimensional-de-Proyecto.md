@@ -167,3 +167,10 @@ CREATE TABLE resolucion
 );
 
 ```
+
+* Evidencia del proceso realizado
+
+En la Imagen 1 se puede apreciar la ejecución satisfactoria del script en el numeral anterior en *SQL Management Studio*.
+
+![okCreación](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/okCreacion.PNG) 
+Imagen 1
