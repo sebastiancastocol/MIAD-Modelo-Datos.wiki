@@ -15,7 +15,7 @@ INSERT INTO aeropuerto(iata,sigla,nombre,gcd_municipio,categoria,latitud,longitu
 INSERT INTO empresa(empresa) VALUES('RIO SUR');
 INSERT INTO tipo_equipo(tipo) VALUES('BE20');
 INSERT INTO tipo_vuelo(tipo) VALUES('T');
-INSERT INTO vuelo(mes,ano,origen,destino,tipo_equipo,tipo_vuelo,trafico,sillas,carga_ofrecida,pasajeros,carga_bordo,vuelos) VALUES(1,2012,1,1,1,1,'N',0,0,4,100,1);
+INSERT INTO vuelo(mes,ano,origen,destino,tipo_equipo,tipo_vuelo,trafico,sillas,empresa,carga_ofrecida,pasajeros,carga_bordo,vuelos) VALUES(1,2012,1,1,1,1,'N',1,0,0,4,100,1);
 INSERT INTO resolucion(resolucion,fecha_vigencia,aeropuerto,fecha_construccion) VALUES('2000','01-02-1987',1,'01-02-2012');
 ```
 
