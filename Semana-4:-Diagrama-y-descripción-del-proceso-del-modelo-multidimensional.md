@@ -1,0 +1,35 @@
+# Diagrama Relacional
+
+Se hizo la evaluación de las variables que tanto en el mundo real como en los datos, se pueden clasificar como entidades o dimensiones independientes. En la *Imagen 1* se puede apreciar el modelo final generado a partir de los dos archivos existentes (*vuelos.csv* y *aeropuertos.csv*). A continuación una breve descripción de las razones que llevaron a generar cada una de esas dimensiones.
+
+* *Resolución (resolucion):* El archivo de aeropuertos contiene información duplicada, que este caso corresponde a la resolución, más específicamente a lo que concierne a la fecha de vigencia. Es por esto que, para evitar duplicidad, y entendiendo que en la realidad sería una entidad, ambos datos se usaron para la creación de una dimensión. Se colocó llave auto contable.
+
+* *Código IATA (iata):* Se considera una entidad independiente que está relacionada con parte de los aeropuertos de una país. Dada esta particularidad, se generó una dimensión para esta entidad, y como la relación es *uno a uno*, se decidió guardar la relación en la variable aeropuerto. Se colocó llave principal auto contable.
+
+* *Departamento (departamento):* Claramente es una entidad, y dada la clara duplicidad de los datos en *aeropuertos.csv*, se destinó una dimensión para este que cuenta solo con una llave auto contable y la sigla *IATA*. La llave que se usó es la misma que tiene en el archivo *aeropuertos.csv*.
+
+* *Municipio (municipio):* Es una entidad y está relacionada con un *Departamento* (varios a uno). Al igual que *Departamento*, crear una dimensión para esta entidad quita la duplicidad de datos en el archivo *aeropuertos.csv*. La llave que se usó es la misma que tiene en el archivo *aeropuertos.csv*.
+
+* *Propietario de Aeropuerto (propietario_aeropuerto:)* Es una entidad y puede tener duplicidad en el archivo *aeropuertos.csv*, y a pesar de no tener sus propias características, debe ser una dimensión. Tiene llave principal auto contable.
+
+* *Explotador de Aeropuerto (explotador_aeropuerto:)* Es una entidad y puede tener duplicidad en el archivo *aeropuertos.csv*, y a pesar de no tener sus propias características, debe ser una dimensión. Tiene llave principal auto contable.
+
+* *Clase de Aeropuerto (clase_aeropuerto:)* Es una entidad y tiene duplicidad en el archivo *aeropuertos.csv*, y a pesar de no tener sus propias características, debe ser una dimensión. Tiene llave principal auto contable.
+
+* *Tipo de Aeropuerto (tipo_aeropuerto:)* Es una entidad y tiene duplicidad en el archivo *aeropuertos.csv*, y a pesar de no tener sus propias características, debe ser una dimensión. Tiene llave principal auto contable.
+
+* *Categoría de Aeropuerto (categoria_aeropuerto:)* Es una entidad y tiene duplicidad en el archivo *aeropuertos.csv*, y a pesar de no tener sus propias características, debe ser una dimensión. Tiene llave principal auto contable.
+
+* *Aeropuerto (aeropuerto):* Es una entidad no transaccional que está relacionada con el resto de entidades. La segregación de dimensiones que se desarrolló con el archivo *aeropuertos.csv*, permite que esta esta dimensión ya no tenga duplicidad con ella misma, como ocurre con el archivo inicial. Tiene llave principal auto contable.
+
+* *Aerolínea (empresa):* Es una entidad que si bien no tiene características propias aparentes en loas archivos, si podrían tenerlas. Tiene llave principal auto contable.
+
+* *Tipo de Equipo (tipo_equipo):* Si bien podría ser una columna de la dimensión *Vuelo*, dado que sus posibles valores podrían aumentar, es conveniente que sea una dimensión. Tiene llave principal auto contable.
+
+* *Tipo de Vuelo (tipo_vuelo):* Si bien podría ser una columna de la dimensión *Vuelo*, dado que sus posibles valores podrían aumentar, es conveniente que sea una dimensión. Tiene llave principal auto contable.
+
+* *Vuelo (vuelo):* Es una entidad y aglomera la información contenida en el archivo *vuelos.csv*, ahora por medio del resto de dimensiones independientes creadas. Está relacionada dos veces con la entidad *Aeropuerto* en origen y destino, sin embargo en el cargue de información será para el tablero, será conveniente crear dos veces los aeropuertos para poder hacer mejor el análisis de la información. Tiene llave principal auto contable.
+
+![Modelo Relacional](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/DatabaseDiagram.svg)
+Imagen 1: Diagrama relacional (Modelo dimensional).
+
