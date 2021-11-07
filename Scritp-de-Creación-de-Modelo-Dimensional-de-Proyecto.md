@@ -6,7 +6,7 @@ A continuación se aprecia el código que se debe usar para generar en *SQL* el 
 DROP TABLE IF EXISTS resolucion;
 DROP TABLE IF EXISTS vuelo;
 DROP TABLE IF EXISTS aeropuerto;
-DROP TABLE IF EXISTS avion;
+DROP TABLE IF EXISTS tipo_equipo;
 DROP TABLE IF EXISTS empresa;
 DROP TABLE IF EXISTS municipio;
 DROP TABLE IF EXISTS departamento;
@@ -86,7 +86,7 @@ CREATE TABLE aeropuerto
 	sigla varchar(3) NOT NULL UNIQUE,
 	nombre varchar(255) NOT NULL,
 	gcd_municipio varchar(255) NOT NULL,
-	iata int UNIQUE,
+	iata int,
 	categoria int,
 	latitud float(4),
 	longitud float(4),
@@ -96,9 +96,8 @@ CREATE TABLE aeropuerto
 	elevacion int,
 	tipo int NOT NULL,
 	clase int NOT NULL,
-	explotador int NOT NULL,
-	propietario int NOT NULL,
-	fecha_construccion date NOT NULL,
+	explotador int,
+	propietario int,
 
 	PRIMARY KEY(id),
 	FOREIGN KEY(gcd_municipio) REFERENCES municipio(gcd_municipio),
@@ -117,17 +116,14 @@ CREATE TABLE empresa
 	PRIMARY KEY(id)
 );
 
-CREATE TABLE avion
+CREATE TABLE tipo_vuelo
 (
 	id int IDENTITY(1,1),
-	equipo varchar(255) NOT NULL UNIQUE,
-	empresa int NOT NULL,
-
-	PRIMARY KEY(id),
-	FOREIGN KEY(empresa) REFERENCES empresa(id)
+	tipo varchar(255) NOT NULL,
+	PRIMARY KEY(id)
 );
 
-CREATE TABLE tipo_vuelo
+CREATE TABLE tipo_equipo
 (
 	id int IDENTITY(1,1),
 	tipo varchar(255) NOT NULL,
@@ -141,18 +137,18 @@ CREATE TABLE vuelo
 	ano int NOT NULL,
 	origen int NOT NULL,
 	destino int NOT NULL,
-	avion int NOT NULL,
+	tipo_equipo int NOT NULL,
 	tipo_vuelo int NOT NULL,
-	trafico varchar(255) CHECK(trafico = 'N' OR trafico = 'I') NOT NULL,
+	trafico varchar(255) CHECK(trafico = 'N' OR trafico = 'I'),
 	sillas int,
 	carga_ofrecida int,
 	pasajeros int,
 	carga_bordo int,
-	fecha date NOT NULL,
+	vuelos int,
 	PRIMARY KEY(id),
-	FOREIGN KEY(origen) REFERENCES iata(id),
-	FOREIGN KEY(destino) REFERENCES iata(id),
-	FOREIGN KEY(avion) REFERENCES avion(id),
+	FOREIGN KEY(origen) REFERENCES aeropuerto(id),
+	FOREIGN KEY(destino) REFERENCES aeropuerto(id),
+	FOREIGN KEY(tipo_equipo) REFERENCES tipo_equipo(id),
 	FOREIGN KEY(tipo_vuelo) REFERENCES tipo_vuelo(id)
 );
 
@@ -162,6 +158,7 @@ CREATE TABLE resolucion
 	resolucion varchar(255) NOT NULL,
 	fecha_vigencia date,
 	aeropuerto int NOT NULL,
+	fecha_construccion date NOT NULL,
 	PRIMARY KEY(id),
 	FOREIGN KEY(aeropuerto) REFERENCES aeropuerto(id)
 );
