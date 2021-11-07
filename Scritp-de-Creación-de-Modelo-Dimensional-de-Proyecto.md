@@ -144,12 +144,14 @@ CREATE TABLE vuelo
 	carga_ofrecida int,
 	pasajeros int,
 	carga_bordo int,
+        empresa int,
 	vuelos int,
 	PRIMARY KEY(id),
 	FOREIGN KEY(origen) REFERENCES aeropuerto(id),
 	FOREIGN KEY(destino) REFERENCES aeropuerto(id),
 	FOREIGN KEY(tipo_equipo) REFERENCES tipo_equipo(id),
-	FOREIGN KEY(tipo_vuelo) REFERENCES tipo_vuelo(id)
+	FOREIGN KEY(tipo_vuelo) REFERENCES tipo_vuelo(id),
+        FOREIGN KEY(empresa) REFERENCES empresa(id)
 );
 
 CREATE TABLE resolucion
