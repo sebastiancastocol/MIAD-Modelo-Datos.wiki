@@ -7,8 +7,17 @@ Imagen 1
 
 # Script de la ETL (Python)
 
-'''
-from numpy.core.fromnumeric import nonzero
+Se generaron las tres etapas de la ETL en Python. Se hizo uso de las siguientes librerías:
+
+* pyodbc 
+* pandas 
+* os
+* numpy
+
+Se cargaron los ficheros *vuelos.csv* y *aeropuertos.csv* como archivos locales. Una vez cargados, se procede a desagregar las tablas en las 13 dimensiones y un tabla de hecho. Se limpiaron los datos y se modificaron los registros *NaN* a *None*. Finalmente, por medio de las librería *pyodbc* se procedió  a realizar el cargue de los registros a la base de datos generada con anticipación.
+
+```
+
 import pyodbc 
 import pandas as pd
 from pandas import ExcelWriter
@@ -316,4 +325,5 @@ tipoVuelo = extractDFOneColumn(vuelos,'tipo_vuelo','tipo')
 loadTipoVuelo(tipoVuelo,conexion)
 vuelo = extractVuelo(vuelos,empresa,aeropuerto,tipoVuelo,tipoEquipo)
 loadVuelo(vuelo,conexion)
-'''
+
+```
