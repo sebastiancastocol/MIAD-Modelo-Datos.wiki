@@ -24,7 +24,7 @@ Se hizo la evaluación de las variables que tanto en el mundo real como en los d
 
 * *Aerolínea (empresa):* Es una entidad que si bien no tiene características propias aparentes en loas archivos, si podrían tenerlas. Tiene llave principal auto contable.
 
-* *Avión (avion):* Es una entidad que está adscrita a una Aerolínea, de manera que está relacionada *varios a uno* con esta. Se agregó una característica propia, el *Tipo de Equipo*, y se colocó libre. Tiene llave principal auto contable.
+* *Tipo de Equipo (tipo_equipo):* Si bien podría ser una columna de la dimensión *Vuelo*, dado que sus posibles valores podrían aumentar, es conveniente que sea una dimensión. Tiene llave principal auto contable.
 
 * *Tipo de Vuelo (tipo_vuelo):* Si bien podría ser una columna de la dimensión *Vuelo*, dado que sus posibles valores podrían aumentar, es conveniente que sea una dimensión. Tiene llave principal auto contable.
 
