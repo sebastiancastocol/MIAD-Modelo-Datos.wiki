@@ -286,10 +286,10 @@ def loadTipoVuelo(df,conexion):
 def loadVuelo(df,conexion):
     try:
         with conexion.cursor() as cursor:
-            consulta = "INSERT INTO vuelo(mes,ano,origen,destino,tipo_equipo,tipo_vuelo,trafico,sillas,carga_ofrecida,pasajeros,carga_bordo,vuelos) VALUES (?,?,?,?,?,?,?,?,?,?,?,?);"
+            consulta = "INSERT INTO vuelo(mes,ano,origen,destino,tipo_equipo,tipo_vuelo,trafico,sillas,empresa,carga_ofrecida,pasajeros,carga_bordo,vuelos) VALUES (?,?,?,?,?,?,?,?,?,?,?,?);"
             # Podemos llamar muchas veces a .execute con datos distintos
             for index, row in df.iterrows():
-                cursor.execute(consulta, (row['mes' ],row['ano'],row['origen'],row['destino'],row['tipo_equipo'],row['tipo_vuelo'],row['trafico'],row['sillas'],row['carga_ofrecida'],row['pasajeros'],row['carga_bordo'],row['vuelos']))
+                cursor.execute(consulta, (row['mes' ],row['ano'],row['origen'],row['destino'],row['tipo_equipo'],row['tipo_vuelo'],row['trafico'],row['sillas'],row['empresa'],row['carga_ofrecida'],row['pasajeros'],row['carga_bordo'],row['vuelos']))
             
     except Exception as e:
         print("Ocurrió un error al insertar: ", e)
