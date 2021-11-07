@@ -122,6 +122,10 @@ def extractResolucion(df,aeropuerto):
     data = pd.merge(data, aeropuerto[['sigla','id']], left_on='sigla',right_on='sigla',how='left')
     data.drop(['sigla'], axis=1,inplace=True)
     data.rename({'id_x': 'id','id_y':'aeropuerto'}, axis=1, inplace=True)
+
+    data['fecha_construccion'] = data['fecha_construccion'].replace({'2007-11-31': '2007-11-30'})
+    data['fecha_construccion'] = data['fecha_construccion'].replace({'1996-02-30': '1996-02-29'})
+    data = data.replace({np.nan: None})
     return data
 def extractVuelo(df,empresa,iata,tipoVuelo,tipoEquipo):
     data = df.sort_values(['ano', 'mes','origen','destino'], ascending = (True, True,True,True))
@@ -289,6 +293,17 @@ def loadVuelo(df,conexion):
             
     except Exception as e:
         print("Ocurrió un error al insertar: ", e)
+def loadResolucion(df,conexion):
+    try:
+        with conexion.cursor() as cursor:
+            consulta = "INSERT INTO resolucion(resolucion,fecha_vigencia,aeropuerto,fecha_construccion) VALUES (?,?,?,?);"
+            # Podemos llamar muchas veces a .execute con datos distintos
+            for index, row in df.iterrows(): 
+                print(row['aeropuerto'])
+                cursor.execute(consulta, (row['resolucion'],row['fecha_vigencia'],row['aeropuerto'],row['fecha_construccion']))
+            
+    except Exception as e:
+        print("Ocurrió un error al insertar: ", e)
 direccion_servidor = 'LAP-SCASTRO'
 nombre_bd = 'semana 4 MIAD ETL'
 nombre_usuario = 'sa'
@@ -325,5 +340,9 @@ tipoVuelo = extractDFOneColumn(vuelos,'tipo_vuelo','tipo')
 loadTipoVuelo(tipoVuelo,conexion)
 vuelo = extractVuelo(vuelos,empresa,aeropuerto,tipoVuelo,tipoEquipo)
 loadVuelo(vuelo,conexion)
+resolucion = extractResolucion(aeropuertos,aeropuerto)
+loadResolucion(resolucion,conexion)
+
+conexion.close()
 
 ```
