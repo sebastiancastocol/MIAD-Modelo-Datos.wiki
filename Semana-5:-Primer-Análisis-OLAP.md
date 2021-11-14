@@ -19,3 +19,22 @@ Se escogió elaborar el primer análisis solicitado por el cliente. A continuaci
 * *Análisis del tráfico de pasajeros aéreos en los aeropuertos de Colombia. Esto incluye Número de pasajeros transportados, desaprovechamiento, cantidad de pasajeros entrantes y salientes, entre otros análisis*
 
 El único requerimiento que no se cumplió fue el de el número de pasajeros transportados, el cual no se generó directamente en una única tabla, la información está desagregada en dos, una por origen y otra por destino. 
+
+![Destino](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/semana5-Destino.PNG)
+Imagen 1
+
+![Destino](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/semana5-Origen.PNG)
+Imagen 2
+
+En las imágenes 1 y 2 se aprecian los respectivos análisis OLAP en las dos tablas mencionadas. Asumiendo que el estudio se realiza a la AeroCivil, el estudio soporta los objetivos del estudio, puesto que le permite a la entidad nacional que rige los aeropuertos en Colombia tener información sucinta sobre las circulación de pasajeros, la cantidad de vuelos y el aprovechamiento de los vuelos en lo que a pasajeros concierne. Por otro lado, el análisis le permite ver rápidamente cuáles son los aeropuertos con mejor y menor aprovechamiento, permitiéndole tomar decisiones sobre, por ejemplo, las frecuencias de los vuelos, intensificación de medidas que promuevan destinos de baja frecuencia, entre otros. 
+
+# Posibles medidas a partir del análisis OLAP
+
+Si bien son varias las medidas de mejora que se pueden tomar a partir del análisis, se evidenciarán dos.
+
+1. Disminuir las frecuencias o los tamaños de los aviones en loas aeropuertos *Tres de Mayo* de *Puerto Asís* y *Vanguardia* de *Villavicencio*.
+2. Dado que el *Aeropuerto el Dorado* es el que más personas mueve, con el fin de aumentar el 79% global de aprovechamiento que tienen los vuelos, verificar la necesidad de modificar frecuencias de vuelos a las ciudades principales (Palmira, Montería, Cartagena de Indias, San Andrés, Cúcuta y Santa Marta).
+
+# Otro Análisis OLAP a partir de los datos.
+
+Los datos permiten contienen el código del tipo de avión que realizó el vuelo, por lo que sería posible buscar la capacidad real de dichos aviones medida en pasajeros, y contrastar si el avión escogido para dichos vuelos debió ser uno con menor capacidad, de manera que el aprovechamiento se lograra aumentar.
