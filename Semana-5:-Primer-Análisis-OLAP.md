@@ -12,6 +12,8 @@ Antes de iniciar el proceso para la generación del análisis OLAP, era crucial 
 
 El mayor reto en el desarrollo del análisis OLAP, y el cuál terminó inconcluso, fue el de lograr generar una fórmula *MDX* que permitiera calcular la cantidad cada medida del modelo considerando la aparición de un aeropuerto en origen o destino. No se halló información consistente y efectiva, que permitiera generar una medida capaz de modelar a cada dimensión, origen y destino, como uno solo bajo un *OR*, es decir, por ejemplo, que si existen solo dos vuelos, uno BOG - SMR (100 pasajeros) y otro CUC - BOG (50 pasajeros), el modelo arrojara 150 pasajeros de BOG, 100 de SMR y 50 e CUC. A pesar de conocer fórmulas en este lenguaje, incluso se usó una, la fórmula *DIVIDE*, no fue posible realizar este análisis en una sola tabla, y se tuvo que tomar la decisión de recurrir a generar una tabla para el análisis de los aeropuertos como orígenes, y otra como destinos, puesto que la búsqueda de una fórmula acarrearía más tiempo y esto no era viable.
 
+Para concluir, Santa Marta tiene e aeropuerto con mayor aprovechamiento tanto como destino cómo con origen. El aeropuerto *El Dorado* tiene una participación del 47% de los pasajeros transportador (Origen - Destino), con un 79% de aprovechamiento, por lo que si se quiere aumentar dicha cifra, es esta ciudad la que se debe analizar con mayor detenimiento. 
+
 # Cumplimiento de Objetivos
 
 Se escogió elaborar el primer análisis solicitado por el cliente. A continuación la descripción del requerimiento:
