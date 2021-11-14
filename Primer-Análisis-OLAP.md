@@ -14,3 +14,8 @@ El mayor reto en el desarrollo del análisis OLAP, y el cuál terminó inconclus
 
 # Cumplimiento de Objetivos
 
+Se escogió elaborar el primer análisis solicitado por el cliente. A continuación la descripción del requerimiento:
+
+* *Análisis del tráfico de pasajeros aéreos en los aeropuertos de Colombia. Esto incluye Número de pasajeros transportados, desaprovechamiento, cantidad de pasajeros entrantes y salientes, entre otros análisis*
+
+El único requerimiento que no se cumplió fue el de el número de pasajeros transportados, el cual no se generó directamente en una única tabla, la información está desagregada en dos, una por origen y otra por destino. 
