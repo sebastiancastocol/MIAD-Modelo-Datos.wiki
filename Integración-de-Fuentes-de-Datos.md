@@ -27,7 +27,7 @@ La búsqueda de nuevas fuentes de datos se realizó bajo la premisa de lograr ob
 
     > *una iniciativa sin ánimo de lucro de la Universidad de Los Andes que tiene como objetivo recolectar, analizar y centralizar información de diferentes entes gubernamentales sobre la infraestructura actual y futura del país. En este sitio encontrará noticias, columnas de opinión, documentos legales, reportes técnicos e información sobre diferentes sectores. Adicionalmente, el sitio cuenta con herramientas de análisis de datos que le permitirán al usuario acceder a la información para crear reportes, y descargarlos libremente, según sus intereses particulares. Toda la información que encontrará en este sitio se puede descargar gratuitamente.*
 
-    Infraestructura Visible es una fuente de datos secundaria, a su vez, estados datos proporcionados son obtenidos de *TerriData*, una iniciativa que pretende promover el uso de indicadores estandarizados que den cuenta de los resultados en diversas dimensiones en las entidades territoriales y que está asociada a el *Departamento Nacional de Planeación*.
+    Infraestructura Visible es una fuente de datos secundaria, a su vez, estados datos proporcionados son obtenidos de [*TerriData*](https://terridata.dnp.gov.co/index-app.html#/descargas), una iniciativa que pretende promover el uso de indicadores estandarizados que den cuenta de los resultados en diversas dimensiones en las entidades territoriales y que está asociada a el *Departamento Nacional de Planeación*.
 
     2. *Potencial de los datos*:
 
