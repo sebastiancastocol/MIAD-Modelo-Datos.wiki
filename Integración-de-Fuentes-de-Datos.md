@@ -201,8 +201,11 @@ Para ambos casos, el total de valores únicos es 41 y el total de valores faltan
 | 2019 |               24 |
 | 2020 |               24 |
 
-    3. PIB
+3. PIB
 
+En la tabla 4 se aprecian algunas estimaciones puntuales del campo valor, que corresponde al PIB de cada combinación año - Departamento. Por otro lado, la imagen 1 denota el histograma de este mismo campo. Note que tiene un comportamiento exponencial. 
+
+**Tabla 4**
 | Item  |                                             Valor |
 |-------|--------------------------------------------------:|
 | count |                                           984,00  |
@@ -214,4 +217,6 @@ Para ambos casos, el total de valores únicos es 41 y el total de valores faltan
 | 75%   |                            18.941.440.000.000,00  |
 | max   |                           229.512.400.000.000,00  |
 
+Imagen 1
 ![Histograma de PIB](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/Semana8_hist_PIB.png)
+
