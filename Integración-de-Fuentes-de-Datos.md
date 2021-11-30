@@ -103,7 +103,7 @@ La base de datos tiene un total de 984 registros.
 
 ### Rango de tiempo medido
 
-Los datos tienen información del 2003 al 2020
+Los datos tienen información del 1980 al 2020
 
 ### Acerca de los campos
 
@@ -220,3 +220,6 @@ En la tabla 4 se aprecian algunas estimaciones puntuales del campo valor, que co
 Imagen 1
 ![Histograma de PIB](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/Semana8_hist_PIB.png)
 
+## Calidad de los Datos
+
+Los datos corresponden a una serie de tiempo para cada uno de los 24 departamentos. Hay información desde 1980 hasta 2020. Así pues, las posibles combinaciones son un total de 984, justamente el valor de registros con los que cuenta la tabla. No hay valores negativos de PIB, no hay registros con valores en blanco y los 984 registros existentes corresponden uno a uno a las posibles combinaciones, es decir, tampoco hay registros repetidos 
