@@ -198,4 +198,4 @@ La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un
 | 2019 |               24 |
 | 2020 |               24 |
 
-    3. 
+    3. PIB
