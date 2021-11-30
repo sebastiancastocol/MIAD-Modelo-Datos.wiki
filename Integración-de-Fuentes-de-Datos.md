@@ -82,3 +82,32 @@ La búsqueda de nuevas fuentes de datos se realizó bajo la premisa de lograr ob
     5. *Confiabilidad*: Fuente primaria, es la entidad que responsable de dicha temática en Colombia.
     6. *Rango fechas*: [2008,2020].
     7. *Granularidad*: Un dato de tasa de ocupación por año y departamento.
+
+# Base de datos escogida y perfilamiento
+
+## Elección
+
+Se decidió trabajar con la base de datos *PIB Anual por Departamento*, esto a razón de: 
+
+* Los datos se extrajeron de una fuente primaria.
+* La fuente garantiza la conversión de los valores de PIB anuales a valores constantes a base 2015.
+* El poder adquisitivo se considera uno de los factores más determinantes para el crecimiento de las cifras de pasajeros. 
+
+## Perfilamiento
+
+1. **Número de registros**
+
+La base de datos tiene un total de 984 registros.
+
+2. **Rango de tiempo medido**
+
+Los datos tienen información del 2003 al 2020
+
+3. v
+
+| Columna                        | Descripción                          | Tipo de variable      |
+|--------------------------------|--------------------------------------|-----------------------|
+| Código Departamento (DIVIPOLA) | Código divipola de cada departamento | Categórica Ordinal    |
+| DEPARTAMENTOS                  | Departamento                         | Categórica Nominal    |
+| ano                            | Año del registro                     | Categórica Ordinal    |
+| valor                          | PIB constante base 2015              | Cuantitativa Continua |
