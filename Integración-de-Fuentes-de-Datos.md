@@ -41,41 +41,23 @@ La búsqueda de nuevas fuentes de datos se realizó bajo la premisa de lograr ob
     6. *Rango fechas*: [2003,2020].
     7. *Granularidad*: Un dato por característica demográfica medida por año y por departamento.
 
-2. **Índices socioeconómicos históricos**: Datos consignados acerca de características de los departamentos de Colombia mes a mes. Un total de 269 características de diversas tipologías se denotan en los datos. A continuación algunos temas descritos en las columnas de los datos:
-    * Población total.
-    * Densidad poblacional.
-    * Población por grupos de edad y género.
-    * Población e áreas urbanas y rurales.
-    * Cobertura de servicios públicos.
-    * Cobertura de educación.
-    * Tasa de analfabetismo.
-    * Resultados de pruebas saber.
-    * Afiliados a régimen contributivo y subsidiado.
-    * Tasas de fecundidad y mortalidad.
-    * Cifras sobre nacidos vivos.
-    * Cobertura de vacunación.
-    * Cifras de violencia, hurto y homicidios.
-    * Cifras de ingresos totales y per cápita.
-    * Desempeños fiscales.
-    * Inversiones.
-    * Cifras de PIB total y por grupos económicos.
-    * Incidencia de pobreza.
-    * Avalúos catastrales.
+2. **PIB anual por departamento**: Información histórica que relaciona año, departamento y PIB (Producto Interno Bruto) en valores constantes a base 2015. A continuación las columnas o características consideradas en los datos:
 
-    1. *Fuente*: Los datos fueron obtenidos de la sitio web de [*Infraestructura Visible*](https://www.infraestructuravisible.org/datos). Allí, ellos mismos se describen cómo:
+    * Año.
+    * Departamento.
+    * PIB constante.
+    * Código divipola del departamento.
 
-    > *una iniciativa sin ánimo de lucro de la Universidad de Los Andes que tiene como objetivo recolectar, analizar y centralizar información de diferentes entes gubernamentales sobre la infraestructura actual y futura del país. En este sitio encontrará noticias, columnas de opinión, documentos legales, reportes técnicos e información sobre diferentes sectores. Adicionalmente, el sitio cuenta con herramientas de análisis de datos que le permitirán al usuario acceder a la información para crear reportes, y descargarlos libremente, según sus intereses particulares. Toda la información que encontrará en este sitio se puede descargar gratuitamente.*
+    1. *Fuente*: Los datos fueron obtenidos de la sitio web del [*Departamento Administrativo Nacional de Estadística (DANE)*](https://www.dane.gov.co/index.php/estadisticas-por-tema/cuentas-nacionales/cuentas-nacionales-departamentales), responsable de la planificación, compilación, análisis y difusión de las estadísticas oficiales de Colombia.
 
-    Infraestructura Visible es una fuente de datos secundaria, a su vez, estados datos proporcionados son obtenidos de [*TerriData*](https://terridata.dnp.gov.co/index-app.html#/descargas), una iniciativa que pretende promover el uso de indicadores estandarizados que den cuenta de los resultados en diversas dimensiones en las entidades territoriales y que está asociada a el *Departamento Nacional de Planeación*.
-
-    2. *Potencial de los datos*: Con estos datos se podría hacer un modelo de regresión lineal muy completo para intentar predecir el comportamientos de los vuelos a partir de variables demográficas. Las medidas de proporción tomarían mayor relevancia para dicho estudio, puesto que las económicas no tienen indicaciones expresas de estar en valores constantes a base de algún año, y sin tener dicha certeza, cualquier estudio que se haga pierde relevancia. Básicamente, todas las variables mencionadas en la descripción de los datos podrían contrastarse para verificar matemáticamente o gráficamente la relación con el número de viajes, pasajeros y carga.
+    2. *Potencial de los datos*: Con estos datos sería posible encontrar año a año, una posible relación entre el PIB por departamento y la cantidad de vuelos, número de pasajeros y carga transportada, todo esto partiendo seguramente de la relación del origen de los vuelos con esta nueva data, y no con el destino.
 
     3. *Características Generales*:
-        * *Registros*: 165.852
-        * *Filas*: 612
-        * *Columnas*: 271
-        * *Registros en blanco*: 77.007
+        * *Registros*: 3940
+        * *Filas*: 984
+        * *Columnas*: 4
+        * *Registros en blanco*: 0
     4. *Frecuencia*: Actualización anual.
-    5. *Confiabilidad*: Fuente secundaria, los cuáles obtiene los datos de otra fuente no primaria consolidadora.
-    6. *Rango fechas*: [2003,2020].
-    7. *Granularidad*: Un dato por característica demográfica medida por año y por departamento.
+    5. *Confiabilidad*: Si bien no es la entidad que directamente administra la economía del país y su información, se puede considerar una fuente primaria de información, esto a razón de ser ente responsable de las estadísticas oficiales de Colombia.
+    6. *Rango fechas*: [1980,2020].
+    7. *Granularidad*: Un dato de PIB  constante por año y departamento.
