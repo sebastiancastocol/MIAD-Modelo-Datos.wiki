@@ -97,15 +97,15 @@ Se decidió trabajar con la base de datos *PIB Anual por Departamento*, esto a r
 
 Los datos son una serie de tiempo, es decir, cada dato para cada departamento está igualmente espaciado (un dato por año).
 
-1. **Número de registros**
+### Número de registros
 
 La base de datos tiene un total de 984 registros.
 
-2. **Rango de tiempo medido**
+### Rango de tiempo medido
 
 Los datos tienen información del 2003 al 2020
 
-3. **Acerca de los campos**
+### Acerca de los campos
 
 La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un resumen con el tipo de variable y descripción de cada campo.
 
@@ -117,9 +117,11 @@ La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un
 | ano                            | Año del registro                     | Categórica Ordinal    |
 | valor                          | PIB constante base 2015              | Cuantitativa Continua |
 
-    1. Código divipola y Departamento
-    
-    Si bien son dos campos distintos, están relacionados, es decir, tienen una relación uno a uno, por eso se analizarán como su fueran un único campo. Para ambos casos, el total de valores únicos es 24 y el total de valores faltantes es 0. En la tabla 2 se aprecia la cantidad de registros por cada categoría. Note que para todas las categorías, el número de registros es igual y corresponde al número de años con datos, comportamiento que corresponde a una serie de tiempo.
+
+
+1. Código divipola y Departamento
+  
+Si bien son dos campos distintos, están relacionados, es decir, tienen una relación uno a uno, por eso se analizarán como su fueran un único campo. Para ambos casos, el total de valores únicos es 24 y el total de valores faltantes es 0. En la tabla 2 se aprecia la cantidad de registros por cada categoría. Note que para todas las categorías, el número de registros es igual y corresponde al número de años con datos, comportamiento que corresponde a una serie de tiempo.
 
 **Tabla 2**
 | Código Divipola | Departamento       | Número de registros |
@@ -149,9 +151,10 @@ La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un
 | 73              | Tolima             | 41                  |
 | 76              | Valle del Cauca    | 41                  |
 
-    2. Año
 
-    Para ambos casos, el total de valores únicos es 41 y el total de valores faltantes es 0. En la tabla 3 se aprecia la cantidad de registros por cada categoría. Note que para todas las categorías, el número de registros es igual al número de departamentos, comportamiento que corresponde a una serie de tiempo.
+2. Año
+
+Para ambos casos, el total de valores únicos es 41 y el total de valores faltantes es 0. En la tabla 3 se aprecia la cantidad de registros por cada categoría. Note que para todas las categorías, el número de registros es igual al número de departamentos, comportamiento que corresponde a una serie de tiempo.
 
 **Tabla 3**
 | Año  | Número registros |
@@ -199,3 +202,5 @@ La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un
 | 2020 |               24 |
 
     3. PIB
+
+![Histograma de PIB](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/Semana8_hist_PIB.png)
