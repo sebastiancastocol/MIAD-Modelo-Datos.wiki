@@ -119,7 +119,9 @@ La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un
 
     1. Código divipola y Departamento
     
-    
+    Si bien son dos campos distintos, están relacionados, es decir, tienen una relación uno a uno, por eso se analizarán como su fueran un único campo. Para ambos casos, el total de valores únicos es 24 y el total de valores faltantes es 0. En la tabla 2 se aprecia la cantidad de registros por cada categoría. Note que para todas las categorías, el número de registros es igual y corresponde al número de años con datos, comportamiento que corresponde a una serie de tiempo.
+
+**Tabla 2**
 | Código Divipola | Departamento       | Número de registros |
 |-----------------|--------------------|--------------------:|
 | 5               | Antioquia          | 41                  |
@@ -149,6 +151,9 @@ La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un
 
     2. Año
 
+    Para ambos casos, el total de valores únicos es 41 y el total de valores faltantes es 0. En la tabla 3 se aprecia la cantidad de registros por cada categoría. Note que para todas las categorías, el número de registros es igual al número de departamentos, comportamiento que corresponde a una serie de tiempo.
+
+**Tabla 3**
 | Año  | Número registros |
 |------|-----------------:|
 | 1980 |               24 |
@@ -193,3 +198,4 @@ La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un
 | 2019 |               24 |
 | 2020 |               24 |
 
+    3. 
