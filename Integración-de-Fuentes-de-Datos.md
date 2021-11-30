@@ -95,6 +95,8 @@ Se decidió trabajar con la base de datos *PIB Anual por Departamento*, esto a r
 
 ## Perfilamiento
 
+Los datos son una serie de tiempo, es decir, cada dato para cada departamento está igualmente espaciado (un dato por año).
+
 1. **Número de registros**
 
 La base de datos tiene un total de 984 registros.
@@ -103,11 +105,91 @@ La base de datos tiene un total de 984 registros.
 
 Los datos tienen información del 2003 al 2020
 
-3. v
+3. **Acerca de los campos**
 
+La base de datos tiene en total 4 campos o columnas. En la tabla 1 se aprecia un resumen con el tipo de variable y descripción de cada campo.
+
+**Tabla 1**
 | Columna                        | Descripción                          | Tipo de variable      |
 |--------------------------------|--------------------------------------|-----------------------|
 | Código Departamento (DIVIPOLA) | Código divipola de cada departamento | Categórica Ordinal    |
 | DEPARTAMENTOS                  | Departamento                         | Categórica Nominal    |
 | ano                            | Año del registro                     | Categórica Ordinal    |
 | valor                          | PIB constante base 2015              | Cuantitativa Continua |
+
+    1. Código divipola y Departamento
+    
+    
+| Código Divipola | Departamento       | Número de registros |
+|-----------------|--------------------|--------------------:|
+| 5               | Antioquia          | 41                  |
+| 8               | Atlántico          | 41                  |
+| 11              | Bogotá D.C.        | 41                  |
+| 13              | Bolívar            | 41                  |
+| 15              | Boyacá             | 41                  |
+| 17              | Caldas             | 41                  |
+| 18              | Caquetá            | 41                  |
+| 19              | Cauca              | 41                  |
+| 20              | Cesar              | 41                  |
+| 23              | Córdoba            | 41                  |
+| 25              | Cundinamarca       | 41                  |
+| 27              | Chocó              | 41                  |
+| 41              | Huila              | 41                  |
+| 44              | La Guajira         | 41                  |
+| 47              | Magdalena          | 41                  |
+| 50              | Meta               | 41                  |
+| 52              | Nariño             | 41                  |
+| 54              | Norte de Santander | 41                  |
+| 63              | Quindío            | 41                  |
+| 66              | Risaralda          | 41                  |
+| 68              | Santander          | 41                  |
+| 70              | Sucre              | 41                  |
+| 73              | Tolima             | 41                  |
+| 76              | Valle del Cauca    | 41                  |
+
+    2. Año
+
+| Año  | Número registros |
+|------|-----------------:|
+| 1980 |               24 |
+| 1981 |               24 |
+| 1982 |               24 |
+| 1983 |               24 |
+| 1984 |               24 |
+| 1985 |               24 |
+| 1986 |               24 |
+| 1987 |               24 |
+| 1988 |               24 |
+| 1989 |               24 |
+| 1990 |               24 |
+| 1991 |               24 |
+| 1992 |               24 |
+| 1993 |               24 |
+| 1994 |               24 |
+| 1995 |               24 |
+| 1996 |               24 |
+| 1997 |               24 |
+| 1998 |               24 |
+| 1999 |               24 |
+| 2000 |               24 |
+| 2001 |               24 |
+| 2002 |               24 |
+| 2003 |               24 |
+| 2004 |               24 |
+| 2005 |               24 |
+| 2006 |               24 |
+| 2007 |               24 |
+| 2008 |               24 |
+| 2009 |               24 |
+| 2010 |               24 |
+| 2011 |               24 |
+| 2012 |               24 |
+| 2013 |               24 |
+| 2014 |               24 |
+| 2015 |               24 |
+| 2016 |               24 |
+| 2017 |               24 |
+| 2018 |               24 |
+| 2019 |               24 |
+| 2020 |               24 |
+
