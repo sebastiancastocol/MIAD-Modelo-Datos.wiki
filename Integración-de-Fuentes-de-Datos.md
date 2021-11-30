@@ -53,7 +53,7 @@ La búsqueda de nuevas fuentes de datos se realizó bajo la premisa de lograr ob
     2. *Potencial de los datos*: Con estos datos sería posible encontrar año a año, una posible relación entre el PIB por departamento y la cantidad de vuelos, número de pasajeros y carga transportada, todo esto partiendo seguramente de la relación del origen de los vuelos con esta nueva data, y no con el destino.
 
     3. *Características Generales*:
-        * *Registros*: 3940
+        * *Registros*: 3936
         * *Filas*: 984
         * *Columnas*: 4
         * *Registros en blanco*: 0
@@ -61,3 +61,24 @@ La búsqueda de nuevas fuentes de datos se realizó bajo la premisa de lograr ob
     5. *Confiabilidad*: Si bien no es la entidad que directamente administra la economía del país y su información, se puede considerar una fuente primaria de información, esto a razón de ser ente responsable de las estadísticas oficiales de Colombia.
     6. *Rango fechas*: [1980,2020].
     7. *Granularidad*: Un dato de PIB  constante por año y departamento.
+
+3. **Tasa de Ocupación**: Información histórica que relaciona año, departamento y tasa de ocupación, es decir, la porción de la población colombiana con trabajo. A continuación las columnas o características consideradas en los datos:
+
+    * Año.
+    * Departamento.
+    * Tasa de ocupación.
+    * Periodicidad.
+
+    1. *Fuente*: Los datos fueron obtenidos de la sitio web del [*Ministerio de Trabajo*](http://filco.mintrabajo.gov.co/FILCO/faces/indicadores.jsf?nombre=Tasa+de+ocupacion&ind=96), responsable de formular, implementar y orientar la política laboral y las relaciones laborales para estimular el crecimiento del empleo a través de programas de generación de empleo. También se encarga de los derechos laborales, las pensiones y la seguridad y salud ocupacional en Colombia.
+
+    2. *Potencial de los datos*: Con estos datos sería posible encontrar año a año, una posible relación entre el Tasa de Ocupación por departamento y el número de pasajeros, todo esto partiendo seguramente de la relación del origen de los vuelos con esta nueva data, y no con el destino.
+
+    3. *Características Generales*:
+        * *Registros*: 1248
+        * *Filas*: 312
+        * *Columnas*: 4
+        * *Registros en blanco*: 0
+    4. *Frecuencia*: Actualización anual.
+    5. *Confiabilidad*: Fuente primaria, es la entidad que responsable de dicha temática en Colombia.
+    6. *Rango fechas*: [2008,2020].
+    7. *Granularidad*: Un dato de tasa de ocupación por año y departamento.
