@@ -203,4 +203,15 @@ Para ambos casos, el total de valores únicos es 41 y el total de valores faltan
 
     3. PIB
 
+| Item  |                                             Valor |
+|-------|--------------------------------------------------:|
+| count |                                           984,00  |
+| mean  |                            20.228.660.000.000,00  |
+| std   |                            30.979.290.000.000,00  |
+| min   |                             1.116.686.000.000,00  |
+| 25%   |                             5.067.575.000.000,00  |
+| 50%   |                             9.286.796.000.000,00  |
+| 75%   |                            18.941.440.000.000,00  |
+| max   |                           229.512.400.000.000,00  |
+
 ![Histograma de PIB](https://github.com/sebastiancastocol/MIAD-Modelo-Datos/blob/main/Semana8_hist_PIB.png)
