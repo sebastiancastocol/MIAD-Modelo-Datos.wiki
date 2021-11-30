@@ -23,7 +23,7 @@ La búsqueda de nuevas fuentes de datos se realizó bajo la premisa de lograr ob
     * Incidencia de pobreza.
     * Avalúos catastrales.
 
-    1. *Fuente*: Los datos fueron obtenidos de la sitio web de *Infraestructura Visible*. Allí, ellos mismo se describen cómo:
+    1. *Fuente*: Los datos fueron obtenidos de la sitio web de [*Infraestructura Visible*](https://www.infraestructuravisible.org/datos). Allí, ellos mismos se describen cómo:
 
     > *una iniciativa sin ánimo de lucro de la Universidad de Los Andes que tiene como objetivo recolectar, analizar y centralizar información de diferentes entes gubernamentales sobre la infraestructura actual y futura del país. En este sitio encontrará noticias, columnas de opinión, documentos legales, reportes técnicos e información sobre diferentes sectores. Adicionalmente, el sitio cuenta con herramientas de análisis de datos que le permitirán al usuario acceder a la información para crear reportes, y descargarlos libremente, según sus intereses particulares. Toda la información que encontrará en este sitio se puede descargar gratuitamente.*
 
@@ -31,4 +31,8 @@ La búsqueda de nuevas fuentes de datos se realizó bajo la premisa de lograr ob
 
     2. *Potencial de los datos*:
 
-    2. 
+    3. *Características Generales*:
+        * *Filas*:
+        * *Columnas*:
+    4. *Frecuencia*:
+    5. *Confiabilidad*:
